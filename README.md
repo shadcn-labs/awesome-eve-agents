@@ -27,6 +27,7 @@
 - **[Deep Search Agent](https://agentcn.vercel.app/docs/agents/eve/deep-search)** — Agent that researches a question, evaluates its own findings, and iterates until the answer is complete and cited.
 - **[Docs Expert Agent](https://agentcn.vercel.app/docs/agents/eve/docs-expert)** — Agent that answers questions about libraries and APIs by searching the live web and citing sources.
 - **[AI SEO Audit Agent](https://agentcn.vercel.app/docs/agents/eve/ai-seo-audit)** — Agent that fetches a page through context.dev and scores its readability to AI answer engines across six categories, returning failing checks and an agent-ready fix prompt.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Data & Databases
 
